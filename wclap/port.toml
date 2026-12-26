@@ -6,7 +6,7 @@ license = "MIT"
 [upstream]
 repository = "https://github.com/charCulbert/mno"
 commit = "92d052f96b85329116329097e78a903faf65bfa8"
-changes = "Built for WebAssembly with circuit-forge's toolchain. The plugin and its page are the original's."
+changes = "Built for WebAssembly with circuit-forge's toolchain. The page has IBM's complete IBM Plex Mono files instead of subsets."
 
 [[component]]
 name = "char-clap-template"
@@ -36,5 +36,6 @@ name = "IBM Plex Mono"
 kind = "font"
 license = "OFL-1.1"
 url = "https://github.com/IBM/plex"
+revision = "1da12f02587b630c07e92692d21492d722f53614" # release @ibm/plex-mono@1.1.0
 paths = ["resources/page/fonts/IBMPlexMono-400.woff2", "resources/page/fonts/IBMPlexMono-500.woff2"]
 notice = ["resources/page/fonts/OFL-IBMPlexMono.txt"]
