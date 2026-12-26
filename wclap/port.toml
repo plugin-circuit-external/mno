@@ -1,0 +1,40 @@
+title = "MNO"
+description = "Analog-style monophonic synthesizer with PWM, LFOs, wave shaping and folding"
+authors = ["Charlie Culbert"]
+license = "MIT"
+
+[upstream]
+repository = "https://github.com/charCulbert/mno"
+commit = "92d052f96b85329116329097e78a903faf65bfa8"
+changes = "Built for WebAssembly with circuit-forge's toolchain. The plugin and its page are the original's."
+
+[[component]]
+name = "char-clap-template"
+license = "MIT"
+url = "https://github.com/charCulbert/char-clap-template"
+revision = "f477c4af9c8d41d80454d08f3e73bb347020d4e3"
+paths = ["wclap/char-clap-template"]
+notice = ["wclap/char-clap-template/LICENSE"]
+
+[[component]]
+name = "compost"
+license = "MIT"
+url = "https://github.com/charCulbert/compost"
+paths = ["resources/page/compost"]
+notice = ["resources/page/compost/LICENSE"]
+
+[[component]]
+name = "Barlow Semi Condensed"
+kind = "font"
+license = "OFL-1.1"
+url = "https://github.com/jpt/barlow"
+paths = ["resources/page/fonts/BarlowSemiCondensed-500.woff2", "resources/page/fonts/BarlowSemiCondensed-600.woff2"]
+notice = ["resources/page/fonts/OFL-BarlowSemiCondensed.txt"]
+
+[[component]]
+name = "IBM Plex Mono"
+kind = "font"
+license = "OFL-1.1"
+url = "https://github.com/IBM/plex"
+paths = ["resources/page/fonts/IBMPlexMono-400.woff2", "resources/page/fonts/IBMPlexMono-500.woff2"]
+notice = ["resources/page/fonts/OFL-IBMPlexMono.txt"]
